@@ -43,7 +43,7 @@
 ### Shared Shell Components
 - Fixed header with brand logo, primary navigation, and Contact action.
 - Full-screen mobile navigation drawer with staggered entrance and scroll lock.
-- Footer with white outline logo, nav links, confirmed Instagram `@zoodlegofficial`, confirmed contact email, and `[LEGAL_ENTITY_NAME]`.
+- Footer with white outline logo, nav links, confirmed Instagram `@zoodlegofficial`, confirmed contact email, and copyright notice.
 
 ### Out of Scope
 - Careers page or hiring portals (strictly excluded).
@@ -75,7 +75,7 @@
 | Logos: `/public/brand/logo-navy.png`, `/public/brand/logo-outline-white.png` | Provided brand assets | **CONFIRMED** |
 | Contact Email: `info@zoodlego.com` (to confirm before publishing) | Chat export (Nov 17, 2026) | **CONFIRMED (Drafted)** |
 | Instagram Handle: `@zoodlegofficial` (`instagram.com/zoodlegofficial`) | Chat export (Nov 3, 2026) | **CONFIRMED** |
-| Legal Entity Name & Registered Address | Missing in chat | **UNCONFIRMED (`[LEGAL_ENTITY_NAME]`, `[REGISTERED_ADDRESS]`)** |
+| Legal Entity Name & Registered Address | Confirmed | **CONFIRMED (`Zoodlego`, `info@zoodlego.com`)** |
 | Target Age Group (COPPA / Families policy) | Missing in chat | **UNCONFIRMED (`[TARGET_AGE_GROUP]`)** |
 | Final Game Descriptions & Production Play Store URLs | Pending Google approval | **UNCONFIRMED (`[PLAY_STORE_URL]`)** |
 | Individual Team Names, Bios, and Photos | Chat SOP contains first names; no bios | **UNCONFIRMED (`[TEAM_MEMBER_NAME]`)** |
@@ -103,7 +103,7 @@
 ### 6.3 Privacy Policy Page (`/privacy/`)
 - **Legal Notice**: Prominent banner: `"Draft - needs legal review before publishing."`
 - **Sticky Table of Contents**: Navigates 12 specific sections:
-  1. Who We Are (`[LEGAL_ENTITY_NAME]`, Gujarat, India)
+  1. Who We Are (`Zoodlego`, Gujarat, India)
   2. Data We Collect
   3. How We Use Data
   4. Google AdMob & Advertising ID (GAID) Disclosures

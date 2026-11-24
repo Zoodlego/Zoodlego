@@ -91,7 +91,7 @@ export function Footer() {
 
         {/* Bottom Bar: Copyright & Founding Milestone with Tabular-Nums */}
         <div className="pt-8 w-full flex flex-col sm:flex-row items-start sm:items-center justify-between type-caption text-slate-400 gap-4">
-          <p>© <span className="tabular-nums font-medium">{currentYear}</span> Zoodlego Studios [LEGAL_ENTITY_NAME]. All rights reserved.</p>
+          <p>© <span className="tabular-nums font-medium">{currentYear}</span> Zoodlego Studios. All rights reserved.</p>
           <p className="text-slate-400">
             Founded <span className="tabular-nums font-medium">Nov 4, 2026</span> • Gujarat, India
           </p>

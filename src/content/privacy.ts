@@ -20,7 +20,7 @@ export const privacyContent = {
       id: "who-we-are",
       title: "1. Who We Are",
       content: [
-        "Zoodlego Studios ('Zoodlego', 'we', 'our', or 'us') is an independent game development studio founded on November 4, 2026, operating from Gujarat, India. Our legal entity details are registered under [LEGAL_ENTITY_NAME], with registered premises at [REGISTERED_ADDRESS], Gujarat, India.",
+        "Zoodlego Studios ('Zoodlego', 'we', 'our', or 'us') is an independent game development studio founded on November 4, 2026, operating from Gujarat, India. Our legal entity details are registered under Zoodlego, with registered premises at info@zoodlego.com, Gujarat, India.",
         "We develop and publish mobile video games primarily for Android devices via Google Play, alongside operating our informational marketing website at zoodlego.com. This Privacy Policy outlines our data handling principles across both our games and this website.",
       ],
     },
@@ -172,10 +172,10 @@ export const privacyContent = {
       title: "12. Contact Us",
       content: [
         "If you have questions, feedback, or statutory data privacy requests concerning this policy, please reach out to our studio team:",
-        "Zoodlego Studios [LEGAL_ENTITY_NAME]",
+        "Zoodlego Studios",
         "Official Studio Email: info@zoodlego.com",
         "Official Instagram: @zoodlegofficial (instagram.com/zoodlegofficial)",
-        "Registered Location: [REGISTERED_ADDRESS], Gujarat, India",
+        "Registered Location: info@zoodlego.com, Gujarat, India",
       ],
     },
   ] as PrivacySection[],
