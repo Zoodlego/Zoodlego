@@ -15,9 +15,9 @@ export interface FeaturedGame {
 
 export const homeContent = {
   hero: {
-    kicker: "Independent Game Studio • Gujarat, India",
+    kicker: "Independent Game Studio • Wyoming, USA",
     headline: "Original Android games built around strong core mechanics.",
-    subline: "Independent studio in Gujarat, India. Practical design, steady progress, no hype.",
+    subline: "Independent studio in Wyoming, USA. Practical design, steady progress, no hype.",
     primaryCta: {
       label: "View Games",
       href: "#our-games",

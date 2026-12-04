@@ -16,14 +16,14 @@ export const aboutContent = {
   hero: {
     kicker: "About Zoodlego • Founded Nov 4, 2026",
     headline: "An Independent Studio Dedicated to Satisfying Mobile Games.",
-    subline: "Based in Gujarat, India, we build intuitive, tactile Android arcade and puzzle games focused on genuine player enjoyment.",
+    subline: "Based in Wyoming, USA, we build intuitive, tactile Android arcade and puzzle games focused on genuine player enjoyment.",
   },
   story: {
     kicker: "Studio Origin",
     headline: "Built on a Love for Simple, Polished Play",
     badge: "Internal Draft: Pending Team Confirmation",
     paragraphs: [
-      "Zoodlego was established on November 4, 2026, in Gujarat, India. We build games around responsive touch controls and solid core mechanics.",
+      "Zoodlego was established on November 4, 2026, in Wyoming, USA. We build games around responsive touch controls and solid core mechanics.",
       "We test prototypes on real Android hardware before committing to production. Our pipeline spans 3D spatial gameplay, directional arrow puzzles, and color-matching mechanics.",
       "Alongside Android releases on Google Play, we engineer lightweight games suited for instant browser play on platforms like YouTube Playables.",
     ],

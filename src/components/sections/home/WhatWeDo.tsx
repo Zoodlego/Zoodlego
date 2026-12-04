@@ -35,7 +35,7 @@ export function WhatWeDo() {
 
           <div className="pt-6 border-t border-slate-200 w-full">
             <Caption theme="light" className="font-mono text-slate-500 uppercase tracking-wider block">
-              PLATFORM: ANDROID FIRST • GUJARAT, INDIA
+              PLATFORM: ANDROID FIRST • WYOMING, USA
             </Caption>
           </div>
         </motion.div>

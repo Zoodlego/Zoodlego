@@ -20,8 +20,8 @@ export const privacyContent = {
       id: "who-we-are",
       title: "1. Who We Are",
       content: [
-        "Zoodlego Studios ('Zoodlego', 'we', 'our', or 'us') is an independent game development studio founded on November 4, 2026, operating from Gujarat, India. Our legal entity details are registered under Zoodlego, with registered premises at info@zoodlego.com, Gujarat, India.",
-        "We develop and publish mobile video games primarily for Android devices via Google Play, alongside operating our informational marketing website at zoodlego.com. This Privacy Policy outlines our data handling principles across both our games and this website.",
+        "Zoodlego Studios ('Zoodlego', 'we', 'our', or 'us') is an independent game development studio founded on November 4, 2026, operating from Wyoming, USA. Our legal entity details are registered under Zoodlego, with registered premises at info@zoodlego.com, Wyoming, USA.",
+        "We develop and publish mobile video games primarily for Android devices via Google Play, alongside operating our informational marketing website at https://www.zoodlego.com. This Privacy Policy outlines our data handling principles across both our games and this website.",
       ],
     },
     {
@@ -95,7 +95,7 @@ export const privacyContent = {
       id: "user-rights-and-choices",
       title: "9. Player Rights & Statutory Choices",
       content: [
-        "Depending on your jurisdiction (such as under the GDPR in the UK/EU, California CCPA/CPRA, or applicable Indian data privacy legislation), you possess clear rights regarding your data:",
+        "Depending on your jurisdiction (such as under applicable US state privacy laws including California CCPA/CPRA, GDPR in the UK/EU, or other international data protection legislation), you possess clear rights regarding your data:",
         "• Right of Access: You may request details of the personal data we hold about you.",
         "• Right to Rectification or Erasure: You may ask us to correct inaccurate data or delete information you have provided to us.",
         "• Right to Restrict Processing: You may object to or limit certain processing activities.",
@@ -125,7 +125,7 @@ export const privacyContent = {
             "Game Title: Hole Rush 3D | Platform: Android | Status: v1.0 Built",
             "Data Handled: Google AdMob ad requests (GAID), device hardware capabilities, and game level progression stored locally on your device.",
             "In-App Ads: Banner and interstitial ads powered by Google AdMob SDK.",
-            "Official Play Store Policy URL: https://zoodlego.com/privacy/#hole-rush-3d",
+            "Official Play Store Policy URL: https://www.zoodlego.com/privacy/#hole-rush-3d",
           ],
         },
         {
@@ -135,7 +135,7 @@ export const privacyContent = {
             "Game Title: Arrow Puzzle | Platform: Android | Status: Google Play Testing Track",
             "Data Handled: Closed test track diagnostics, localized puzzle progress stored in private device sandbox, AdMob test ad SDK requests.",
             "In-App Ads: Google AdMob ad units.",
-            "Official Play Store Policy URL: https://zoodlego.com/privacy/#arrow-puzzle",
+            "Official Play Store Policy URL: https://www.zoodlego.com/privacy/#arrow-puzzle",
           ],
         },
         {
@@ -144,7 +144,7 @@ export const privacyContent = {
           content: [
             "Game Title: Hexa Puzzle | Platform: Android | Status: Ready for Release",
             "Data Handled: Local high-score data and board state (color cluster clearing logic). Non-personalized and personalized ad telemetry through Google AdMob.",
-            "Official Play Store Policy URL: https://zoodlego.com/privacy/#hexa-puzzle",
+            "Official Play Store Policy URL: https://www.zoodlego.com/privacy/#hexa-puzzle",
           ],
         },
         {
@@ -153,7 +153,7 @@ export const privacyContent = {
           content: [
             "Game Title: Block Puzzle | Platform: Android | Status: Ready for Release",
             "Data Handled: High scores and tactile grid preferences stored locally on Android storage. AdMob banner and interstitial delivery.",
-            "Official Play Store Policy URL: https://zoodlego.com/privacy/#block-puzzle",
+            "Official Play Store Policy URL: https://www.zoodlego.com/privacy/#block-puzzle",
           ],
         },
         {
@@ -162,7 +162,7 @@ export const privacyContent = {
           content: [
             "Working Title: Limbo-inspired action | Platform: Android | Status: In Active Development",
             "Data Handled: Precision touch input buffering, checkpoint saves, and performance profiling metrics during pre-release builds.",
-            "Official Play Store Policy URL: https://zoodlego.com/privacy/#limbo-inspired",
+            "Official Play Store Policy URL: https://www.zoodlego.com/privacy/#limbo-inspired",
           ],
         },
       ],
@@ -175,7 +175,7 @@ export const privacyContent = {
         "Zoodlego Studios",
         "Official Studio Email: info@zoodlego.com",
         "Official Instagram: @zoodlegofficial (instagram.com/zoodlegofficial)",
-        "Registered Location: info@zoodlego.com, Gujarat, India",
+        "Registered Location: info@zoodlego.com, Wyoming, USA",
       ],
     },
   ] as PrivacySection[],

@@ -14,13 +14,13 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://zoodlego.com"),
+  metadataBase: new URL("https://www.zoodlego.com"),
   title: {
     default: "Zoodlego: Independent Mobile Game Studio",
     template: "%s | Zoodlego",
   },
   description:
-    "Zoodlego is an independent game development studio creating original Android arcade and puzzle titles.",
+    "Zoodlego is an independent game development studio based in Wyoming, USA creating original Android arcade and puzzle titles.",
   keywords: [
     "Zoodlego",
     "Game Studio",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     title: "Zoodlego: Independent Mobile Game Studio",
     description:
       "Original Android arcade and puzzle games engineered for tactile play.",
-    url: "https://zoodlego.com",
+    url: "https://www.zoodlego.com/",
     siteName: "Zoodlego",
     images: [
       {

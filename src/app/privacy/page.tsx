@@ -11,6 +11,9 @@ export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
     "Review Zoodlego's privacy policy, data collection practices, user rights, and security policies.",
+  alternates: {
+    canonical: "/privacy/",
+  },
 };
 
 export default function PrivacyPage() {

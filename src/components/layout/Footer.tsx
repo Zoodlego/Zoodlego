@@ -32,7 +32,7 @@ export function Footer() {
             </Link>
 
             <p className="type-caption text-slate-400 max-w-sm font-normal leading-relaxed">
-              Independent game development studio based in Gujarat, India. Crafting tactile, mechanics-first mobile titles.
+              Independent game development studio based in Wyoming, USA. Crafting tactile, mechanics-first mobile titles.
             </p>
           </div>
 
@@ -93,7 +93,7 @@ export function Footer() {
         <div className="pt-8 w-full flex flex-col sm:flex-row items-start sm:items-center justify-between type-caption text-slate-400 gap-4">
           <p>© <span className="tabular-nums font-medium">{currentYear}</span> Zoodlego Studios. All rights reserved.</p>
           <p className="text-slate-400">
-            Founded <span className="tabular-nums font-medium">Nov 4, 2026</span> • Gujarat, India
+            Founded <span className="tabular-nums font-medium">Nov 4, 2026</span> • Wyoming, USA
           </p>
         </div>
       </div>

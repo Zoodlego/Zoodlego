@@ -12,6 +12,9 @@ export const metadata: Metadata = {
   title: "Zoodlego: Independent Mobile Game Studio",
   description:
     "Original Android games built around strong core mechanics. Explore our titles, engineering pipeline, and studio team.",
+  alternates: {
+    canonical: "/",
+  },
 };
 
 export default function HomePage() {

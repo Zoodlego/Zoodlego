@@ -19,8 +19,8 @@ export function Story() {
     },
     {
       label: "LOCATION",
-      value: "Gujarat, India",
-      sub: "Regional Studio",
+      value: "Wyoming, USA",
+      sub: "United States",
     },
     {
       label: "PLATFORM",
