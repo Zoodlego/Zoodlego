@@ -11,9 +11,6 @@ export const metadata: Metadata = {
   title: "About Us",
   description:
     "Learn about Zoodlego's origin story, design ethos, core studio values, and leadership team.",
-  alternates: {
-    canonical: "/about/",
-  },
 };
 
 export default function AboutPage() {

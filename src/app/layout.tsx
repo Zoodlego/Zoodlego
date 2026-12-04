@@ -14,9 +14,9 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.zoodlego.com"),
+  metadataBase: new URL("https://zoodlego.com"),
   title: {
-    default: "Zoodlego: Independent Mobile Game Studio",
+    default: "Zoodlego",
     template: "%s | Zoodlego",
   },
   description:
@@ -30,10 +30,10 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Zoodlego Studios" }],
   openGraph: {
-    title: "Zoodlego: Independent Mobile Game Studio",
+    title: "Zoodlego",
     description:
       "Original Android arcade and puzzle games engineered for tactile play.",
-    url: "https://www.zoodlego.com/",
+    url: "https://zoodlego.com",
     siteName: "Zoodlego",
     images: [
       {
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Zoodlego: Independent Mobile Game Studio",
+    title: "Zoodlego",
     description:
       "Original Android arcade and puzzle games engineered for tactile play.",
     images: ["/og-image.png"],

@@ -9,12 +9,11 @@ import { ContactCTA } from "@/components/sections/shared/ContactCTA";
 import { homeContent } from "@/content/home";
 
 export const metadata: Metadata = {
-  title: "Zoodlego: Independent Mobile Game Studio",
+  title: {
+    absolute: "Zoodlego",
+  },
   description:
     "Original Android games built around strong core mechanics. Explore our titles, engineering pipeline, and studio team.",
-  alternates: {
-    canonical: "/",
-  },
 };
 
 export default function HomePage() {
